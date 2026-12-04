@@ -10,13 +10,6 @@ https://github.com/cubacupa/mytvbox-atv-releases/releases/latest
 
 在 Releases 页面下载最新的 `mytvbox-vX.Y.Z.apk`，直接安装。
 
-## 历史版本
-
-| 版本 | 大小 | 下载 |
-|---|---|---|
-| v1.1.3 | 7.6M | [下载](https://github.com/cubacupa/mytvbox-atv-releases/raw/main/apk/mytvbox-v1.1.3.apk) |
-| v1.1.2 | 7.6M | [下载](https://github.com/cubacupa/mytvbox-atv-releases/raw/main/apk/mytvbox-v1.1.2.apk) |
-| v1.1.1 | 7.6M | [下载](https://github.com/cubacupa/mytvbox-atv-releases/raw/main/apk/mytvbox-v1.1.1.apk) |
 
 ## 更新
 
